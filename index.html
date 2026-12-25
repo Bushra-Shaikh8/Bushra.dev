@@ -641,8 +641,13 @@
                 margin-bottom: 1.2rem;
             }
 
+            .polaroid-wrap {
+                width: min(300px, 78vw);
+                margin-inline: auto;
+            }
+
             .polaroid {
-                width: min(78%, 300px);
+                width: 100%;
             }
         }
 
@@ -1470,6 +1475,48 @@
                 transform: none;
             }
         }
+
+        @media (max-width:900px) {
+            .sticker.s2 {
+                bottom: auto;
+                top: 8px;
+                left: -6px;
+            }
+        }
+
+        /* ===== small-screen fixes ===== */
+        @media (max-width:640px) {
+            .sticker.s2 {
+                bottom: auto;
+                top: 8px;
+                left: -6px;
+            }
+
+            .postcard .to {
+                padding-right: 74px;
+            }
+
+            .stamp {
+                top: 12px;
+                right: 12px;
+                width: 62px;
+                height: 62px;
+                font-size: .46rem;
+                border-width: 2px;
+            }
+
+            .shot {
+                padding: 20px 16px;
+            }
+
+            .win-body {
+                min-height: 130px;
+            }
+
+            .email-row a {
+                font-size: 1rem;
+            }
+        }
     </style>
 </head>
 
@@ -1547,7 +1594,8 @@
             <h2 class="sec-title">A bit <span class="mark">about me</span></h2>
             <div class="about-grid">
                 <div class="about-copy reveal">
-                    <p>I hold a BS in Computer Science from <strong>Begum Nusrat Bhutto Women University (BNBWU)</strong>, where I studied between 2022 and 2026. Alongside my degree, I've
+                    <p>I hold a BS in Computer Science from <strong>Begum Nusrat Bhutto Women University
+                            (BNBWU)</strong>, where I studied between 2022 and 2026. Alongside my degree, I've
                         been building hands-on experience across the stack: frontend interfaces, backend APIs,
                         databases, and mobile apps.</p>
                     <p>My toolkit spans <strong>React, Node.js and Express</strong> on the web side, <strong>Python and
@@ -1626,7 +1674,9 @@
                         <h4>Flutter Mobile App Development</h4>
                         <div class="tl-org">Mobile Development Track</div>
                         <p>Focused on building and shipping cross-platform mobile apps.</p>
-                        <div class="tl-tags"><span>Flutter</span><span>Dart</span><span>Firebase</span><span>Provider</span><span>API integration</span></div>
+                        <div class="tl-tags">
+                            <span>Flutter</span><span>Dart</span><span>Firebase</span><span>Provider</span><span>API
+                                integration</span></div>
                     </div>
                 </li>
                 <li>
@@ -1635,7 +1685,9 @@
                         <h4>MERN Stack / Full-Stack Development</h4>
                         <div class="tl-org">S.M.I.T. — Saylani Mass I.T. Training</div>
                         <p>Trained in building complete full-stack applications end to end.</p>
-                        <div class="tl-tags"><span>React</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span><span>REST APIs</span></div>
+                        <div class="tl-tags">
+                            <span>React</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span><span>REST
+                                APIs</span></div>
                     </div>
                 </li>
             </ol>
@@ -1716,7 +1768,8 @@
         <section id="contact">
             <p class="eyebrow">05 — contact</p>
             <h2 class="contact-big">Let's build <span class="mark">something.</span></h2>
-            <p class="contact-sub hand">chalo, let's make something good together <i class="fa-solid fa-handshake"></i></p>
+            <p class="contact-sub hand">chalo, let's make something good together <i class="fa-solid fa-handshake"></i>
+            </p>
 
             <div class="contact-grid">
                 <div class="postcard reveal">
@@ -1729,9 +1782,11 @@
                         <button class="copy" id="copyBtn" type="button">Copy</button>
                     </div>
                     <div class="links">
-                        <a href="http://www.linkedin.com/in/bushra-shaikh-web" target="_blank" rel="noopener">LinkedIn ↗</a>
+                        <a href="http://www.linkedin.com/in/bushra-shaikh-web" target="_blank" rel="noopener">LinkedIn
+                            ↗</a>
                         <a href="https://github.com/bushra-shaikh8" target="_blank" rel="noopener">GitHub ↗</a>
-                        <a href="https://www.instagram.com/bushrashaikh.dev/" target="_blank" rel="noopener">Instagram ↗</a>
+                        <a href="https://www.instagram.com/bushrashaikh.dev/" target="_blank" rel="noopener">Instagram
+                            ↗</a>
                     </div>
                 </div>
 
@@ -1748,9 +1803,11 @@
                         </div>
                         <div class="field">
                             <label for="cMessage">message</label>
-                            <textarea id="cMessage" rows="4" placeholder="Tell me about your project..." required></textarea>
+                            <textarea id="cMessage" rows="4" placeholder="Tell me about your project..."
+                                required></textarea>
                         </div>
-                        <button type="submit" class="btn send"><i class="fa-brands fa-whatsapp"></i> Send on WhatsApp</button>
+                        <button type="submit" class="btn send"><i class="fa-brands fa-whatsapp"></i> Send on
+                            WhatsApp</button>
                         <p class="note">Opens WhatsApp with your message pre-filled — nothing is sent automatically.</p>
                     </form>
                 </div>
